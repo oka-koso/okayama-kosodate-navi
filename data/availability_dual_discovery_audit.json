@@ -1,29 +1,15 @@
 {
-  "generated_at": "2026-12-01 06:30",
+  "generated_at": "2026-12-02 14:55",
   "source_page": "https://www.city.okayama.jp/kurashi/0000012977.html",
-  "source_page_updated": "2026-11-24",
+  "source_page_updated": "2026-12-02",
   "april_source_page": "https://www.city.okayama.jp/kurashi/0000017002.html",
   "april_source_page_updated": "2026-10-14",
-  "monthly_candidate": {
-    "stream": "monthly",
-    "score": 15,
-    "order": 63,
-    "title": "【認可保育園等】令和9年1月 受入見込み (PDF形式、386.92KB)",
-    "url": "https://www.city.okayama.jp/kurashi/cmsfiles/contents/0000012/12977/R9.1ninka3.pdf"
-  },
+  "monthly_candidate": null,
   "april_candidate": null,
-  "all_candidates": [
-    {
-      "stream": "monthly",
-      "score": 15,
-      "order": 63,
-      "title": "【認可保育園等】令和9年1月 受入見込み (PDF形式、386.92KB)",
-      "url": "https://www.city.okayama.jp/kurashi/cmsfiles/contents/0000012/12977/R9.1ninka3.pdf"
-    }
-  ],
+  "all_candidates": [],
   "april_candidates": [],
   "results": {
-    "monthly": "updated",
+    "monthly": "not-published-now",
     "april": "not-published-yet"
   }
 }
