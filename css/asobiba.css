@@ -14,3 +14,6 @@
 .play-check-links a{text-decoration:underline;text-underline-offset:.15em;color:#245b48}
 .play-card p.play-official-links{margin-top:auto}
 @media(max-width:560px){.play-filter{display:grid;grid-template-columns:minmax(0,1fr)}.play-filter select{width:100%}}
+
+.play-filter input[type=search]{font:inherit;color:var(--ink);background:#fff;border:1px solid #5d7869;border-radius:.55rem;padding:.42rem .65rem;min-width:0;max-width:100%;min-height:2.65rem}
+@media(max-width:560px){.play-filter input[type=search]{width:100%}}
