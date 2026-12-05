@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/score-calculator.css">
   <script defer src="js/score-calculator.js?v=20261015-sum"></script>
-<link rel="stylesheet" href="css/site-shell.css?v=20261014-seo">
+<link rel="stylesheet" href="css/site-shell.css?v=20261205-layout">
 <link rel="stylesheet" href="css/site-shell-polish.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2321879700607801"
      crossorigin="anonymous"></script>
@@ -22,12 +22,13 @@
   gtag('config', 'G-961RLY7WVE');
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://oka-koso.github.io/okayama-kosodate-navi/"},{"@type":"ListItem","position":2,"name":"利用調整点数かんたん計算","item":"https://oka-koso.github.io/okayama-kosodate-navi/score.html"}]}</script>
+<link rel="stylesheet" href="css/guide-redesign.css?v=20261205">
 </head>
 <body>
 <div data-site-header></div><nav class="site-breadcrumb" aria-label="パンくずリスト"><ol><li><a href="https://oka-koso.github.io/okayama-kosodate-navi/">ホーム</a></li><li><span aria-current="page">利用調整点数かんたん計算</span></li></ol></nav>
 
-<main>
-  <div class="page-hero">
+<main id="main-content" class="guide-score">
+  <div class="page-hero guide-page-title">
     <div class="container">
       <span class="eyebrow">令和9年度基準</span>
       <h1>利用調整点数かんたん計算</h1>
@@ -38,12 +39,7 @@
   <section class="score-section">
     <div class="container score-layout">
       <div class="score-main">
-        <div class="notice score-notice">
-          <strong>これは試算ツールです</strong><br>
-          岡山市の令和9年度保育利用ガイド・保育利用調整基準をもとに計算します。<br>
-          基礎点数は保護者それぞれ10点満点で、2人分を合算します（最大20点）。そこに世帯の調整点数を加減算します。
-          実際の点数は提出書類等をもとに岡山市が審査・決定します。点数が高くても入園を保証するものではありません。
-        </div>
+        <div class="guide-score-note"><p>入力結果は目安です。実際の点数は岡山市が審査します。</p><details><summary>試算のしくみ</summary><p>令和9年度の保育利用調整基準にもとづき、保護者2人分の基礎点数（各10点満点）と世帯の調整点数で試算します。入園を保証するものではありません。</p></details></div>
 
         <div id="rules-error" class="score-error" hidden>
           点数表を読み込めませんでした。ページを再読み込みしてください。
@@ -262,7 +258,7 @@
 </main>
 
 <div data-site-footer></div>
-<script defer src="js/site-shell.js"></script>
+<script defer src="js/site-shell.js?v=20261205-layout"></script>
 <script defer src="js/site-shell-polish.js"></script>
 </body>
 </html>

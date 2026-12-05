@@ -59,6 +59,11 @@
     if (!element) return;
     const s = describe(dataset, mode, guide);
     element.innerHTML = `<p><strong>${esc(s.title)}</strong></p><p class="small">${esc(s.caption)}</p><p>${esc(s.notice)}</p>${s.nextText ? `<p>${esc(s.nextText)}</p>` : ''}${s.warning ? `<p class="availability-warning">${esc(s.warning)}</p>` : ''}<p class="small">${esc(s.checkedText)}／<a href="${esc(dataset.source_page_url || (mode === 'april' ? 'https://www.city.okayama.jp/kurashi/0000017002.html' : 'https://www.city.okayama.jp/kurashi/0000012977.html'))}" target="_blank" rel="noopener noreferrer">岡山市の公式掲載ページ ↗</a></p>`;
+    if (element.hasAttribute('data-compact')) {
+      const sourceUrl = dataset.source_page_url || (mode === 'april' ? 'https://www.city.okayama.jp/kurashi/0000017002.html' : 'https://www.city.okayama.jp/kurashi/0000012977.html');
+      const caption = s.caption.split('／資料取得時の市ページ更新日：')[0];
+      element.innerHTML = `<p><strong>${esc(s.title)}</strong> <span class="guide-data-caption">${esc(caption)}</span></p><p>${esc(s.notice)}</p>${s.warning ? `<p class="availability-warning">${esc(s.warning)}</p>` : ''}<details><summary>公式資料・次回日程</summary>${s.nextText ? `<p>${esc(s.nextText)}</p>` : ''}<p>${esc(s.checkedText)}／<a href="${esc(sourceUrl)}" target="_blank" rel="noopener noreferrer">岡山市の公式掲載ページ ↗</a>・<a href="moushikomi.html">入園申込ガイド</a></p></details>`;
+    }
     element.hidden = false;
   }
   window.OKNAvailability = {describe, render, nextDeadline};

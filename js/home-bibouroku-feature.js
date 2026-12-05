@@ -39,33 +39,6 @@
            heading.parentElement;
   };
 
-  function addLatestBar(latest) {
-    if (document.querySelector(".home-bibouroku-latest")) return;
-
-    const wrap = document.createElement("div");
-    wrap.className = "home-bibouroku-latest";
-    wrap.innerHTML = `
-      <a class="home-bibouroku-latest__link" href="${latest.url}">
-        <span class="home-bibouroku-latest__new">NEW</span>
-        <span class="home-bibouroku-latest__label">子育て備忘録</span>
-        <span class="home-bibouroku-latest__title"></span>
-        <span class="home-bibouroku-latest__arrow" aria-hidden="true">→</span>
-      </a>`;
-    wrap.querySelector(".home-bibouroku-latest__title").textContent = latest.title;
-
-    const hero = document.querySelector(
-      ".hero, .hero-section, .home-hero, #hero, [class*='hero']"
-    );
-    if (hero) {
-      hero.insertAdjacentElement("afterend", wrap);
-      return;
-    }
-
-    const main = document.querySelector("main");
-    if (main) main.insertAdjacentElement("afterbegin", wrap);
-    else document.body.insertAdjacentElement("afterbegin", wrap);
-  }
-
   function getHomeArticleCards() {
     const bibHeading = findHeading("子育て備忘録");
     const section = findSection(bibHeading);
@@ -111,15 +84,6 @@
     });
   }
 
-  function moveBibourokuAfterFlow() {
-    const bib = findSection(findHeading("子育て備忘録"));
-    const flow = findSection(findHeading("保育園探し・申込みの流れ"));
-    if (!bib || !flow || bib === flow) return;
-    if (flow.nextElementSibling !== bib) {
-      flow.insertAdjacentElement("afterend", bib);
-    }
-  }
-
   async function run() {
     try {
       const dataPromise = globalThis.OKNBibourokuDataPromise || (globalThis.OKNBibourokuDataPromise = fetch(DATA_URL, { cache: "no-store" }).then(res => {
@@ -129,12 +93,9 @@
       const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Tokyo",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());const dm=Object.fromEntries(parts.map(p=>[p.type,p.value]));const today=`${dm.year}-${dm.month}-${dm.day}`;const now=new Date();const articles = normalizeArticles(await dataPromise).filter(a=>{if(a.publish_at)return new Date(a.publish_at)<=now;return !a.published||a.published<=today;});
       if (!articles.length) return;
 
-      addLatestBar(articles[0]);
-
       // bibouroku.js may render its cards asynchronously; retry briefly.
       let tries = 0;
       const apply = () => {
-        moveBibourokuAfterFlow();
         orderCardsAndMarkNew(articles);
         if (++tries < 10 && !getHomeArticleCards().cards.length) {
           setTimeout(apply, 180);

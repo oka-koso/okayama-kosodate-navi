@@ -7,3 +7,12 @@
 .site-breadcrumb a{white-space:nowrap}
 .site-breadcrumb [aria-current=page]{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:560px){.site-breadcrumb{width:calc(100% - 22px);padding-top:8px;font-size:12px}}
+
+/* Calm editorial palette; reserve saturated color for controls and selected states. */
+:root{--bg:#fdfdfb;--surface:#fff;--surface2:#f5f8f6;--ink:#182c23;--muted:#52635a;--brand:#256044;--brand-dark:#174b35;--line:#dce6e0;--accent:#f7c690;--guide-warm:#fbe7d4;--guide-warm-ink:#703710}
+.unified-site-header{background:#fff;border-bottom:1px solid var(--line);backdrop-filter:none}
+.unified-site-header .site-main-nav a[aria-current=page]{background:#e8f2ec;color:#174b35;box-shadow:inset 0 -2px #256044}
+.unified-site-footer{background:#f5f8f5}
+.guide-skip{position:absolute;top:.5rem;left:.75rem;z-index:3100;background:#fff;color:#174b35;border:2px solid #174b35;padding:.55rem .8rem;border-radius:.45rem;transform:translateY(-160%)}
+.guide-skip:focus{transform:none}
+.site-main-nav a:focus-visible,.unified-site-header button:focus-visible,.unified-site-footer a:focus-visible{outline:2px solid #174b35;outline-offset:2px}
