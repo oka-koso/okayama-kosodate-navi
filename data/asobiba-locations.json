@@ -500,6 +500,188 @@
       "lon": 133.524583974597,
       "source": "https://www.okayama-kanko.jp/spot/detail_11709.html",
       "precision": "facility"
+    },
+    {
+      "id": "kurashiki-jidokan",
+      "lat": 34.5739981,
+      "lon": 133.7959946,
+      "precision": "facility",
+      "source": "https://www.city.kurashiki.okayama.jp/cityinfo/facility/1013021/1010919.html#m0"
+    },
+    {
+      "id": "kurashiki-kita-jidokan",
+      "lat": 34.6096627,
+      "lon": 133.7633733,
+      "precision": "facility",
+      "source": "https://www.city.kurashiki.okayama.jp/cityinfo/facility/1013021/1010919.html#m1"
+    },
+    {
+      "id": "kojima-jidokan",
+      "lat": 34.4713043,
+      "lon": 133.8087385,
+      "precision": "facility",
+      "source": "https://www.city.kurashiki.okayama.jp/cityinfo/facility/1013021/1010919.html#m2"
+    },
+    {
+      "id": "tamashima-jidokan",
+      "lat": 34.5444426,
+      "lon": 133.668561,
+      "precision": "facility",
+      "source": "https://www.city.kurashiki.okayama.jp/cityinfo/facility/1013021/1010919.html#m3"
+    },
+    {
+      "id": "mizushima-jidokan",
+      "lat": 34.5403803,
+      "lon": 133.742307,
+      "precision": "facility",
+      "source": "https://www.city.kurashiki.okayama.jp/cityinfo/facility/1013021/1010919.html#m4"
+    },
+    {
+      "id": "mabi-jidokan",
+      "lat": 34.6331594,
+      "lon": 133.7001326,
+      "precision": "facility",
+      "source": "https://www.city.kurashiki.okayama.jp/cityinfo/facility/1013021/1010919.html#m5"
+    },
+    {
+      "id": "okayama-ous-dino",
+      "lat": 34.6969591,
+      "lon": 133.9285159,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_15374.html"
+    },
+    {
+      "id": "okayama-water-museum",
+      "lat": 34.6897226,
+      "lon": 133.9350968,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10038.html"
+    },
+    {
+      "id": "manekineko-museum",
+      "lat": 34.7392911,
+      "lon": 133.944876,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10072.html"
+    },
+    {
+      "id": "kurashiki-natural-history",
+      "lat": 34.5951042,
+      "lon": 133.7686618,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10382.html"
+    },
+    {
+      "id": "betty-smith-jeans",
+      "lat": 34.4765707,
+      "lon": 133.8234383,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10264.html"
+    },
+    {
+      "id": "momotaro-karakuri",
+      "lat": 34.5948347,
+      "lon": 133.7722227,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10407.html"
+    },
+    {
+      "id": "tsuyama-rail",
+      "lat": 35.0536418,
+      "lon": 133.9996022,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10540.html"
+    },
+    {
+      "id": "tsuyama-nature",
+      "lat": 35.0609829,
+      "lon": 134.0052518,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10451.html"
+    },
+    {
+      "id": "takahashi-manga",
+      "lat": 34.7371114,
+      "lon": 133.48323,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10841.html"
+    },
+    {
+      "id": "osafune-sword",
+      "lat": 34.72186,
+      "lon": 134.10701,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_11175.html"
+    },
+    {
+      "id": "mimasaka-orgol",
+      "lat": 34.9937577,
+      "lon": 134.1372702,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_11482.html"
+    },
+    {
+      "id": "kagamino-glass",
+      "lat": 35.2828281,
+      "lon": 133.9261749,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_11776.html"
+    },
+    {
+      "id": "katsuyama-yume",
+      "lat": 35.083205,
+      "lon": 133.6699953,
+      "precision": "facility",
+      "source": "https://www.city.maniwa.lg.jp/soshiki/58/25365.html"
+    },
+    {
+      "id": "hiruzen-shizen",
+      "lat": 35.2947297,
+      "lon": 133.723058,
+      "precision": "facility",
+      "source": "https://www.city.maniwa.lg.jp/soshiki/55/75253.html"
+    },
+    {
+      "id": "takebenomori",
+      "lat": 34.853975,
+      "lon": 133.8513605,
+      "precision": "facility",
+      "source": "https://takebenomorikouen.com/"
+    },
+    {
+      "id": "muko",
+      "lat": 34.591601,
+      "lon": 133.776427,
+      "precision": "facility",
+      "source": "https://www.city.kurashiki.okayama.jp/cityinfo/city-plan/1005997/1011792/1006017/1011076.html"
+    },
+    {
+      "id": "kurashiki-undo",
+      "lat": 34.5887921,
+      "lon": 133.74642,
+      "precision": "facility",
+      "source": "https://www.city.kurashiki.okayama.jp/cityinfo/city-plan/1005997/1011792/1006017/1006018/1011460.html"
+    },
+    {
+      "id": "nakayama-undo",
+      "lat": 34.4837079,
+      "lon": 133.8088452,
+      "precision": "facility",
+      "source": "https://www.city.kurashiki.okayama.jp/cityinfo/city-plan/1005997/1011792/1006017/1006027/1011461.html"
+    },
+    {
+      "id": "mabi-undo",
+      "lat": 34.6423731,
+      "lon": 133.6841395,
+      "precision": "facility",
+      "source": "https://www.city.kurashiki.okayama.jp/cityinfo/city-plan/1005997/1011792/1006017/1006066/1011466.html"
+    },
+    {
+      "id": "kitanagase",
+      "lat": 34.6524044,
+      "lon": 133.8896826,
+      "precision": "facility",
+      "source": "https://kitanagase-park.com/"
     }
   ]
 }
