@@ -18,8 +18,8 @@
       box.hidden = false;
       const map = L.map(box, {scrollWheelZoom: false, zoomControl: true}).setView([34.74, 133.87], 9);
       let consecutiveErrors = 0;
-      const base = L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/std/{z}/{x}/{y}.png', {
-        minZoom: 5,maxZoom: 18, attribution: '<a href="https://maps.gsi.go.jp/development/ichiran.html">地理院タイル</a>'
+      const base = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        minZoom: 5,maxZoom: 18, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
       }).addTo(map);
       base.on('tileload', () => { consecutiveErrors = 0; fallback.hidden = true; });
       base.on('tileerror', () => { if (++consecutiveErrors >= 3) fallback.hidden = false; });
@@ -31,6 +31,22 @@
         if (cls) element.className = cls;
         root.append(element);
         return element;
+      }
+      const glyph = {
+        outdoor: '<path d="m14 7-4 5h2l-3 4h4v2h2v-2h4l-3-4h2Z" fill="#fff"/>',
+        indoor: '<path d="m9 12 5-4 5 4v5h-4v-3h-2v3H9Z" fill="#fff"/>',
+        leisure: '<path d="m14 7 1.7 3.5 3.9.6-2.8 2.7.7 3.9-3.5-1.8-3.5 1.8.7-3.9-2.8-2.7 3.9-.6Z" fill="#fff"/>'
+      };
+      function pin(group) {
+        const card = fromCards.get(group[0].id);
+        const section = card.closest('[data-play-group]')?.id;
+        const type = group.length > 1 ? 'group' : (Object.hasOwn(glyph, section) ? section : 'outdoor');
+        const inner = type === 'group'
+          ? '<text x="14" y="16" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">' + group.length + '</text>'
+          : glyph[type];
+        return L.divIcon({className: 'play-pin-icon play-pin-icon--' + type, iconSize: [30,36], iconAnchor: [15,34],
+          popupAnchor: [0,-28],
+          html: '<svg viewBox="0 0 28 34" aria-hidden="true" focusable="false"><path d="M14 32.5C11.6 29 2 20.8 2 13.7a12 12 0 0 1 24 0C26 20.8 16.4 29 14 32.5Z" fill="currentColor" stroke="white" stroke-width="2"/>' + inner + '</svg>'});
       }
       function render() {
         active.clearLayers();
@@ -58,8 +74,7 @@
             popup.append(row);
           }
           const title = group.map(p => fromCards.get(p.id).querySelector('h3').textContent).join('／');
-          const icon = L.divIcon({className: 'play-pin-icon', iconSize: [29,29], iconAnchor: [14,14],
-            html: group.length > 1 ? String(group.length) : '<span aria-hidden="true">●</span>'});
+          const icon = pin(group);
           const marker = L.marker([group[0].lat, group[0].lon], {icon, title, alt: title, keyboard: true}).addTo(active).bindPopup(popup);
           marker.getElement()?.setAttribute('aria-label', title);
           group.forEach(p => markers.set(p.id, marker));

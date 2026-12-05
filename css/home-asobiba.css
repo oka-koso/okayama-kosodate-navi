@@ -1,0 +1,7 @@
+.home-play-entry{display:grid;grid-template-columns:2.5rem minmax(0,1fr) auto;align-items:center;gap:.7rem;max-width:26rem;margin:1rem 0 .75rem;padding:.65rem .75rem;background:#edf7ee;border:1px solid #a6cbb1;border-radius:.9rem;color:#174c35;text-decoration:none}
+.home-play-entry:hover{background:#e0f1e4;text-decoration:none;border-color:#568d68}
+.home-play-entry:focus-visible{outline:3px solid #2a7150;outline-offset:3px}
+.home-play-entry strong,.home-play-entry small{display:block;line-height:1.35}
+.home-play-entry small{margin-top:.2rem;font-size:.82rem;color:#35594a}
+.home-play-entry__icon{width:2.5rem;height:2.5rem;display:grid;place-items:center;background:#d7eddf;border-radius:50%}
+.home-play-entry__arrow{font-size:1.2rem;font-weight:700}
