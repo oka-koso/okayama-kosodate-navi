@@ -10,14 +10,15 @@
   function update() {
     let count = 0;
     spots.forEach(spot => {
-      const allowedWard = !ward.value || spot.dataset.ward === ward.value;
+      const region = ward.value;
+      const allowedWard = !region || (region === 'city' || region === 'outside' ? spot.dataset.scope === region : spot.dataset.ward === region);
       const allowedAmenity = !amenity.value || spot.dataset.amenities.split(' ').includes(amenity.value);
       spot.hidden = !allowedWard || !allowedAmenity;
       if (!spot.hidden) count += 1;
     });
     groups.forEach(group => { group.hidden = !group.querySelector('[data-play-spot]:not([hidden])'); });
     empty.hidden = count > 0;
-    status.textContent = (ward.value || '岡山市全域') + '：' + count + 'か所';
+    status.textContent = ({city: '岡山市内', outside: '岡山市外'}[ward.value] || ward.value || 'すべてのエリア') + '：' + count + 'か所';
   }
   function revealTarget(hash = location.hash) {
     const target = document.getElementById(hash.slice(1));
