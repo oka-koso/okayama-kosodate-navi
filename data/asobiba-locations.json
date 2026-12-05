@@ -423,6 +423,83 @@
       "precision": "area",
       "source": "https://www.okayama-kanko.jp/spot/detail_13114.html",
       "note": "きびプラザの代表地点。屋外遊具の位置ではありません"
+    },
+    {
+      "id": "north-village",
+      "lat": 35.0388906,
+      "lon": 134.1344168,
+      "source": "https://www.okayama-kanko.jp/spot/detail_13102.html",
+      "precision": "facility"
+    },
+    {
+      "id": "shohoku-sports",
+      "lat": 35.1050939269391,
+      "lon": 134.087673425674,
+      "source": "https://www.okayama-kanko.jp/spot/detail_10551.html",
+      "precision": "facility"
+    },
+    {
+      "id": "kume-sports",
+      "lat": 35.061296,
+      "lon": 133.899882,
+      "source": "https://www.okayama-kanko.jp/spot/detail_10549.html",
+      "precision": "facility"
+    },
+    {
+      "id": "ushimado-olive",
+      "lat": 34.6260071457331,
+      "lon": 134.156289056784,
+      "source": "https://www.okayama-kanko.jp/setouchi/spot/detail_11131.html",
+      "precision": "facility"
+    },
+    {
+      "id": "oku-sports",
+      "lat": 34.6534259997325,
+      "lon": 134.110893660354,
+      "source": "https://www.okayama-kanko.jp/setouchi/spot/detail_11185.html",
+      "precision": "facility"
+    },
+    {
+      "id": "satosho-tsubaki",
+      "lat": 34.5186399,
+      "lon": 133.562182,
+      "source": "https://www.okayama-kanko.jp/spot/detail_11648.html",
+      "precision": "facility"
+    },
+    {
+      "id": "nishiawakura-shibazakura",
+      "lat": 35.2147608081962,
+      "lon": 134.351027678441,
+      "source": "https://www.okayama-kanko.jp/spot/detail_13172.html",
+      "precision": "facility"
+    },
+    {
+      "id": "kamogata-machiya",
+      "lat": 34.5422238,
+      "lon": 133.58801,
+      "source": "https://www.okayama-kanko.jp/spot/detail_11559.html",
+      "precision": "facility"
+    },
+    {
+      "id": "hinase-view",
+      "lat": 34.7303887007,
+      "lon": 134.273722171783,
+      "source": "https://www.okayama-kanko.jp/spot/detail_11017.html",
+      "precision": "facility"
+    },
+    {
+      "id": "misaki-sankyu",
+      "lat": 34.9722876,
+      "lon": 133.8230749,
+      "source": "https://www.okayama-kanko.jp/spot/detail_11880.html",
+      "precision": "facility"
+    },
+    {
+      "id": "shinjo-yurikago",
+      "lat": 35.2225717556812,
+      "lon": 133.524583974597,
+      "source": "https://www.okayama-kanko.jp/spot/detail_11709.html",
+      "precision": "facility"
     }
   ]
 }
