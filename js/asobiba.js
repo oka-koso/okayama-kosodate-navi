@@ -1,29 +1,36 @@
 (() => {
   const form = document.getElementById('play-filter');
   const ward = document.getElementById('play-ward');
+  const amenity = document.getElementById('play-amenity');
+  const empty = document.getElementById('play-empty');
   const status = document.getElementById('play-count');
-  if (!form || !ward || !status) return;
+  if (!form || !ward || !amenity || !status || !empty) return;
   const spots = [...document.querySelectorAll('[data-play-spot]')];
   const groups = [...document.querySelectorAll('[data-play-group]')];
   function update() {
     let count = 0;
     spots.forEach(spot => {
-      spot.hidden = Boolean(ward.value && spot.dataset.ward !== ward.value);
+      const allowedWard = !ward.value || spot.dataset.ward === ward.value;
+      const allowedAmenity = !amenity.value || spot.dataset.amenities.split(' ').includes(amenity.value);
+      spot.hidden = !allowedWard || !allowedAmenity;
       if (!spot.hidden) count += 1;
     });
     groups.forEach(group => { group.hidden = !group.querySelector('[data-play-spot]:not([hidden])'); });
+    empty.hidden = count > 0;
     status.textContent = (ward.value || '岡山市全域') + '：' + count + 'か所';
   }
   function revealTarget(hash = location.hash) {
     const target = document.getElementById(hash.slice(1));
     if (target && (target.hidden || target.closest('[data-play-group][hidden]'))) {
       ward.value = '';
+      amenity.value = '';
       update();
       target.scrollIntoView({block: 'start'});
     }
   }
   form.addEventListener('submit', event => event.preventDefault());
   ward.addEventListener('change', update);
+  amenity.addEventListener('change', update);
   document.querySelectorAll('.play-main a[href^="#"]').forEach(link => {
     link.addEventListener('click', () => revealTarget(link.hash));
   });
