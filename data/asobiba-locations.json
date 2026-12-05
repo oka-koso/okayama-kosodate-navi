@@ -1,0 +1,428 @@
+{
+  "schema": 1,
+  "checked": "2026-12-05",
+  "points": [
+    {
+      "id": "little-planet",
+      "lat": 34.662312,
+      "lon": 133.928711,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E5%8C%97%E5%8C%BA%E8%A1%A8%E7%94%BA2-1-1"
+    },
+    {
+      "id": "saidaiji-center",
+      "lat": 34.656258,
+      "lon": 134.035248,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E6%9D%B1%E5%8C%BA%E8%A5%BF%E5%A4%A7%E5%AF%BA%E4%B8%AD2-16-33"
+    },
+    {
+      "id": "kurashiki-science",
+      "lat": 34.536022,
+      "lon": 133.769562,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%80%89%E6%95%B7%E5%B8%82%E7%A6%8F%E7%94%B0%E7%94%BA%E5%8F%A4%E6%96%B0%E7%94%B0940"
+    },
+    {
+      "id": "kurashiki-child-plaza",
+      "lat": 34.572376,
+      "lon": 133.764206,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%80%89%E6%95%B7%E5%B8%82%E7%AC%B9%E6%B2%96180"
+    },
+    {
+      "id": "tokyo-interior",
+      "lat": 34.675762,
+      "lon": 133.978867,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E4%B8%AD%E5%8C%BA%E7%A5%9E%E4%B8%8B93"
+    },
+    {
+      "id": "seto-park",
+      "lat": 34.748638,
+      "lon": 134.070435,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E6%9D%B1%E5%8C%BA%E7%80%AC%E6%88%B8%E7%94%BA%E5%8D%97%E6%96%B91311"
+    },
+    {
+      "id": "sunagawa",
+      "lat": 34.702885,
+      "lon": 133.756287,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%B7%8F%E7%A4%BE%E5%B8%82%E9%BB%92%E5%B0%BE792"
+    },
+    {
+      "id": "futsukaichi",
+      "lat": 34.645386,
+      "lon": 133.928284,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E5%8C%97%E5%8C%BA%E4%BA%8C%E6%97%A5%E5%B8%82%E7%94%BA56"
+    },
+    {
+      "id": "soja-kita",
+      "lat": 34.696175,
+      "lon": 133.74765,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%B7%8F%E7%A4%BE%E5%B8%82%E7%A6%8F%E4%BA%951200"
+    },
+    {
+      "id": "ikeda-zoo",
+      "lat": 34.674427,
+      "lon": 133.906265,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E5%8C%97%E5%8C%BA%E4%BA%AC%E5%B1%B12-5-1"
+    },
+    {
+      "id": "shibukawa",
+      "lat": 34.45507,
+      "lon": 133.905762,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%8E%89%E9%87%8E%E5%B8%82%E6%B8%8B%E5%B7%9D2-6-1"
+    },
+    {
+      "id": "kuwano",
+      "lat": 34.617508,
+      "lon": 133.979797,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E4%B8%AD%E5%8C%BA%E6%A1%91%E9%87%8E715-2"
+    },
+    {
+      "id": "minami-center",
+      "lat": 34.617844,
+      "lon": 133.918259,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E5%8D%97%E5%8C%BA%E7%A6%8F%E7%94%B0690-1"
+    },
+    {
+      "id": "mabi-fureai",
+      "lat": 34.62925,
+      "lon": 133.692093,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%80%89%E6%95%B7%E5%B8%82%E7%9C%9F%E5%82%99%E7%94%BA%E7%AE%AD%E7%94%B01141-1"
+    },
+    {
+      "id": "omocha",
+      "lat": 34.472408,
+      "lon": 133.894196,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%8E%89%E9%87%8E%E5%B8%82%E6%BB%9D1640-1"
+    },
+    {
+      "id": "noumaru",
+      "lat": 34.661976,
+      "lon": 133.763138,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%B7%8F%E7%A4%BE%E5%B8%82%E8%A5%BF%E9%83%A1411-1"
+    },
+    {
+      "id": "sci-pia",
+      "lat": 34.677145375,
+      "lon": 133.908295315,
+      "precision": "map",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10076.html"
+    },
+    {
+      "id": "maniwa-agri-okayama",
+      "lat": 34.695802,
+      "lon": 133.899626,
+      "precision": "map",
+      "source": "https://www.okayama-kanko.jp/okatabi/1306/page"
+    },
+    {
+      "id": "kodomo-no-mori",
+      "lat": 34.6823993,
+      "lon": 133.9236665,
+      "precision": "map",
+      "source": "https://okayama-kanko.net/sightseeing/spot/611/"
+    },
+    {
+      "id": "sports-grounds",
+      "lat": 34.6787224,
+      "lon": 133.9171824,
+      "precision": "area",
+      "source": "https://www.okayama-momo.jp/parkinginfo/",
+      "note": "園内の代表地点"
+    },
+    {
+      "id": "kurashiki-mirai",
+      "lat": 34.602481009,
+      "lon": 133.762546352,
+      "precision": "map",
+      "source": "https://www.city.kurashiki.okayama.jp/cityinfo/city-plan/1005997/1011792/1006017/1006096/1011469.html"
+    },
+    {
+      "id": "tamashima-mori",
+      "lat": 34.517453,
+      "lon": 133.681612,
+      "precision": "area",
+      "source": "https://www.city.kurashiki.okayama.jp/cityinfo/city-plan/1005997/1011792/1006017/1006037/1011462.html",
+      "note": "園内の代表地点"
+    },
+    {
+      "id": "higashiyama",
+      "lat": 34.656126269,
+      "lon": 133.943797148,
+      "precision": "map",
+      "source": "https://www.okayama-kanko.jp/spot/detail_12893.html"
+    },
+    {
+      "id": "ainomura",
+      "lat": 35.1679789,
+      "lon": 134.380269,
+      "precision": "map",
+      "source": "https://www.city.mimasaka.lg.jp/kanko/spot/sightseeing_facility/1453168587861.html"
+    },
+    {
+      "id": "nagi-park",
+      "lat": 35.118444,
+      "lon": 134.18934,
+      "precision": "map",
+      "source": "https://www.okayama-kanko.jp/okatabi/1071/page"
+    },
+    {
+      "id": "chusei-yumegahara",
+      "lat": 34.673672,
+      "lon": 133.54045,
+      "precision": "map",
+      "source": "https://www.okayama-kanko.jp/ibara/spot/detail_10737.html"
+    },
+    {
+      "id": "ipponmatsu",
+      "lat": 34.657468313,
+      "lon": 134.165880534,
+      "precision": "area",
+      "source": "https://www.okayama-kanko.jp/setouchi/spot/detail_11171.html",
+      "note": "展望園の代表地点"
+    },
+    {
+      "id": "wakemaro",
+      "lat": 34.8117644,
+      "lon": 134.1428703,
+      "precision": "map",
+      "source": "https://www.okayama-kanko.jp/spot/detail_11618.html"
+    },
+    {
+      "id": "yasutomi",
+      "lat": 34.7253808,
+      "lon": 133.8115552,
+      "precision": "map",
+      "source": "https://yasu-tomi.com/access/"
+    },
+    {
+      "id": "fruit-topia",
+      "lat": 34.6317134,
+      "lon": 133.6164923,
+      "precision": "map",
+      "source": "https://www.fruit-topia.com/"
+    },
+    {
+      "id": "south-village",
+      "lat": 34.5484623,
+      "lon": 133.86624634,
+      "precision": "map",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10190.html"
+    },
+    {
+      "id": "matsugahana",
+      "lat": 34.699092,
+      "lon": 133.785986,
+      "precision": "area",
+      "source": "https://ja.localwiki.org/main-ja/松ヶ鼻ファミリーパーク",
+      "note": "公園の代表地点"
+    },
+    {
+      "id": "tondenda",
+      "lat": 34.622471,
+      "lon": 133.895458,
+      "precision": "area",
+      "source": "https://ja.localwiki.org/main-ja/当新田公園",
+      "note": "公園の代表地点"
+    },
+    {
+      "id": "sun-hill",
+      "lat": 34.67639,
+      "lon": 133.9077,
+      "precision": "area",
+      "source": "https://ja.localwiki.org/main-ja/太陽の丘公園",
+      "note": "公園の代表地点"
+    },
+    {
+      "id": "hayashima",
+      "lat": 34.6181857,
+      "lon": 133.8178851,
+      "precision": "area",
+      "source": "https://www.hayashima-furemoripark.com/",
+      "note": "施設案内図の目安"
+    },
+    {
+      "id": "rokuban",
+      "lat": 34.61525049,
+      "lon": 133.99522681,
+      "precision": "area",
+      "source": "https://www.okayama-park.or.jp/rokubangawa/",
+      "note": "施設案内図の目安"
+    },
+    {
+      "id": "nadasaki",
+      "lat": 34.54466819,
+      "lon": 133.86425208,
+      "precision": "area",
+      "source": "https://www.okayama-park.or.jp/nadasaki/",
+      "note": "施設案内図の目安"
+    },
+    {
+      "id": "kurashiki-oka",
+      "lat": 34.57607236,
+      "lon": 133.79575361,
+      "precision": "area",
+      "source": "https://kurashiki-fureainooka.jp/",
+      "note": "施設案内図の目安"
+    },
+    {
+      "id": "kagurao",
+      "lat": 35.078584,
+      "lon": 133.993096,
+      "precision": "area",
+      "source": "https://www.tsuyamakan.jp/rcCEUdxa/qdJn7MSr",
+      "note": "施設案内図の目安"
+    },
+    {
+      "id": "doitsu",
+      "lat": 34.866642,
+      "lon": 134.012457,
+      "precision": "area",
+      "source": "https://www.farmpark.co.jp/doitsunomori/park-guide/",
+      "note": "施設案内図の目安"
+    },
+    {
+      "id": "tsuguro",
+      "lat": 35.26422308,
+      "lon": 133.79210222,
+      "precision": "area",
+      "source": "https://www.city.maniwa.lg.jp/soshiki/14/2565.html",
+      "note": "施設案内図の目安"
+    },
+    {
+      "id": "wake-yakult",
+      "lat": 34.80940118,
+      "lon": 134.12716396,
+      "precision": "area",
+      "source": "https://www.yakult.co.jp/maintenance/visit/factory/c18.html",
+      "note": "施設位置の目安"
+    },
+    {
+      "id": "saidaiji-park",
+      "lat": 34.650288,
+      "lon": 134.028564,
+      "precision": "area",
+      "source": "https://www.okayama-park.or.jp/saidaiji/",
+      "note": "公表住所付近"
+    },
+    {
+      "id": "urayasu",
+      "lat": 34.59922,
+      "lon": 133.9128,
+      "precision": "area",
+      "source": "https://famimap.jp/place/55713",
+      "note": "西地区付近"
+    },
+    {
+      "id": "rsk-rose",
+      "lat": 34.647636,
+      "lon": 133.835358,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E5%8C%97%E5%8C%BA%E6%92%AB%E5%B7%9D1592-1"
+    },
+    {
+      "id": "sanyo-fureai",
+      "lat": 34.766514,
+      "lon": 134.0190228,
+      "precision": "map",
+      "source": "https://www.okayama-kanko.jp/spot/detail_11222.html"
+    },
+    {
+      "id": "miyama",
+      "lat": 34.520054,
+      "lon": 133.926861,
+      "precision": "area",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10633.html",
+      "note": "道の駅みやま公園の入口付近。遊具広場の位置ではありません"
+    },
+    {
+      "id": "kiyone-hiroba",
+      "lat": 34.6555981,
+      "lon": 133.7540868,
+      "precision": "map",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10801.html"
+    },
+    {
+      "id": "kumenan-michi",
+      "lat": 34.912194,
+      "lon": 133.9471997,
+      "precision": "area",
+      "source": "https://www.okayama-kanko.jp/spot/detail_11861.html",
+      "note": "道の駅の代表地点"
+    },
+    {
+      "id": "tai-minato",
+      "lat": 34.509438809,
+      "lon": 133.956620693,
+      "precision": "map",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10630.html"
+    },
+    {
+      "id": "tsuyama-green",
+      "lat": 35.092435,
+      "lon": 134.0027278,
+      "precision": "area",
+      "source": "https://www.okayama-kanko.jp/spot/detail_16291.html",
+      "note": "複合公園の代表地点。トリムの森の遊具の位置ではありません"
+    },
+    {
+      "id": "hokubo-hotaru",
+      "lat": 34.970243124,
+      "lon": 133.624831438,
+      "precision": "map",
+      "source": "https://www.okayama-kanko.jp/spot/detail_11432.html"
+    },
+    {
+      "id": "niimi-wanpaku",
+      "lat": 34.9652592,
+      "lon": 133.4719151,
+      "precision": "area",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10960.html",
+      "note": "複合公園の代表地点"
+    },
+    {
+      "id": "kagamino-fureai",
+      "lat": 35.0891427,
+      "lon": 133.9349139,
+      "precision": "map",
+      "source": "https://www.okayama-kanko.jp/okatabi/1301/page"
+    },
+    {
+      "id": "ibara-refresh",
+      "lat": 34.5791072,
+      "lon": 133.4511136,
+      "precision": "area",
+      "source": "https://www.okayama-kanko.jp/mice/sports/detail_10696.html",
+      "note": "複合公園の代表地点"
+    },
+    {
+      "id": "kibi-kids",
+      "lat": 34.834883164,
+      "lon": 133.760617338,
+      "precision": "area",
+      "source": "https://www.okayama-kanko.jp/spot/detail_13114.html",
+      "note": "きびプラザの代表地点"
+    },
+    {
+      "id": "kibi-nijiiro",
+      "lat": 34.834883164,
+      "lon": 133.760617338,
+      "precision": "area",
+      "source": "https://www.okayama-kanko.jp/spot/detail_13114.html",
+      "note": "きびプラザの代表地点。屋外遊具の位置ではありません"
+    }
+  ]
+}

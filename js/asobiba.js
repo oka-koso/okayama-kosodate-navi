@@ -23,6 +23,7 @@
     groups.forEach(group => { group.hidden = !group.querySelector('[data-play-spot]:not([hidden])'); });
     empty.hidden = count > 0;
     status.textContent = ({city: '岡山市内', outside: '岡山市外'}[ward.value] || ward.value || 'すべてのエリア') + '：' + count + 'か所';
+    window.dispatchEvent(new CustomEvent('play:filtered'));
   }
   function revealTarget(hash = location.hash) {
     const target = document.getElementById(hash.slice(1));
