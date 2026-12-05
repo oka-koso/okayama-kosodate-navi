@@ -174,7 +174,7 @@
   }
 
   function initMap(){
-    map=L.map('home-map',{zoomControl:true,scrollWheelZoom:false}).setView([34.655,133.92],11);
+    map=L.map('home-map',{zoomControl:true,scrollWheelZoom:true}).setView([34.655,133.92],11);
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
     document.querySelectorAll('[data-home-map-ward]').forEach(btn=>btn.addEventListener('click',()=>setWard(btn.dataset.homeMapWard||'')));
   }

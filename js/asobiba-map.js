@@ -16,7 +16,7 @@
       if (!points.length) { status.textContent = 'この地図に表示できる地点はまだありません。施設一覧をご利用ください。'; return; }
       const L = window.L;
       box.hidden = false;
-      const map = L.map(box, {scrollWheelZoom: false, zoomControl: true}).setView([34.74, 133.87], 9);
+      const map = L.map(box, {scrollWheelZoom: true, zoomControl: true}).setView([34.74, 133.87], 9);
       let consecutiveErrors = 0;
       const base = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         minZoom: 5,maxZoom: 18, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
