@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "points": [
     {
       "id": "little-planet",
@@ -682,6 +682,13 @@
       "lon": 133.8896826,
       "precision": "facility",
       "source": "https://kitanagase-park.com/"
+    },
+    {
+      "id": "kasaoka-nagayama",
+      "lat": 34.4942421236862,
+      "lon": 133.5111842227356,
+      "precision": "facility",
+      "source": "https://www.city.kasaoka.okayama.jp/map/ryokudou11.html"
     }
   ]
 }
