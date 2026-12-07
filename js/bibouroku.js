@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const base = document.documentElement.dataset.siteBase || '';
-  const categories = ['園選び・保活', '入園申込・手続き', '入園準備・通園生活'];
+  const categories = ['園選び・保活', '入園申込・手続き', '入園準備・通園生活', '子育て・暮らし'];
   const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
   const dateJP = value => { const p = String(value || '').split('-'); return p.length === 3 ? `${Number(p[0])}年${Number(p[1])}月${Number(p[2])}日` : value || ''; };
   function imageFor(article) {
