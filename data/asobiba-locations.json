@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "points": [
     {
       "id": "little-planet",
@@ -689,6 +689,41 @@
       "lon": 133.5111842227356,
       "precision": "facility",
       "source": "https://www.city.kasaoka.okayama.jp/map/ryokudou11.html"
+    },
+    {
+      "id": "ibara-kyogamaru",
+      "lat": 34.5958385,
+      "lon": 133.4373279,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10716.html"
+    },
+    {
+      "id": "niimi-ikura",
+      "lat": 34.9278693,
+      "lon": 133.523606,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_12984.html"
+    },
+    {
+      "id": "niimi-maki",
+      "lat": 34.9716827592778,
+      "lon": 133.583439588546,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10993.html"
+    },
+    {
+      "id": "hiruzen-jersey",
+      "lat": 35.301839,
+      "lon": 133.65247,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_11289.html"
+    },
+    {
+      "id": "bisei-observatory",
+      "lat": 34.6720056,
+      "lon": 133.5453968,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10745.html"
     }
   ]
 }
