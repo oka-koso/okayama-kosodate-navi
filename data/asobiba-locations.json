@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "points": [
     {
       "id": "little-planet",
@@ -724,6 +724,27 @@
       "lon": 133.5453968,
       "precision": "facility",
       "source": "https://www.okayama-kanko.jp/spot/detail_10745.html"
+    },
+    {
+      "id": "soja-kinojo",
+      "lat": 34.725793,
+      "lon": 133.758651,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_10812.html"
+    },
+    {
+      "id": "maniwa-kizz",
+      "lat": 35.014584,
+      "lon": 133.747986,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%9C%9F%E5%BA%AD%E5%B8%82%E8%90%BD%E5%90%88%E5%9E%82%E6%B0%B4618"
+    },
+    {
+      "id": "maniwa-miyashiba",
+      "lat": 35.087456,
+      "lon": 133.736511,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%9C%9F%E5%BA%AD%E5%B8%82%E4%B9%85%E4%B8%961435"
     }
   ]
 }
