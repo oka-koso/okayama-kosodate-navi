@@ -6,7 +6,7 @@
 .play-amenities{padding:.55rem .65rem;border-radius:.7rem;background:#f1f7f2;color:#28483a}
 .play-card .play-amenities div{grid-template-columns:minmax(6.4rem,46%) minmax(0,1fr);gap:.35rem;padding:.3rem 0}
 .play-amenities div+div{border-top:1px solid #dae6dc}
-.play-amenities dt,.play-amenities dd{font-size:.84rem;overflow-wrap:anywhere}
+.play-amenities dt,.play-amenities dd{font-size:var(--font-ui,.9375rem);overflow-wrap:anywhere}
 .play-unverified{color:#4d6056}
 .play-check-links{font-size:.86rem;border-top:1px solid #e3ece6;padding-top:.45rem}
 .play-check-links summary{cursor:pointer;color:#245b48;font-weight:700}
@@ -35,7 +35,7 @@
 .play-popup div+div{border-top:1px solid #ddd;padding-top:.4rem;margin-top:.4rem}
 .play-popup p{margin:.35rem 0}.play-popup a{display:inline-block;padding:.25rem 0;font-weight:700;font-size:.91rem}
 .play-detail{max-width:54rem}.play-detail .play-hero{grid-template-columns:1fr;gap:0}
-.play-detail .play-hero h1{font-size:clamp(1.75rem,4.8vw,2.9rem);overflow-wrap:anywhere}.play-detail .play-section p{max-width:72ch;line-height:1.78}
+.play-detail .play-hero h1{font-size:clamp(1.75rem,4.8vw,2.9rem);overflow-wrap:anywhere}.play-detail .play-section p{max-width:72ch;font-size:var(--font-reading,1.0625rem);line-height:1.85}
 .play-detail-photo{margin:1.1rem 0 0}.play-detail-photo img{width:100%;height:auto;max-height:520px;object-fit:contain;border-radius:.85rem;background:#eef4ef;display:block}
 .play-detail-photo figcaption{font-size:.83rem;color:#445851;margin-top:.45rem}
 .play-detail-info{padding:1.1rem;border:1px solid var(--line);border-radius:1rem;background:#fff}
@@ -43,3 +43,11 @@
 .play-detail-info dt{font-weight:700;color:#2d4c3f}.play-detail-info dd{margin:0;overflow-wrap:anywhere}.play-detail-more a:not(.btn){text-decoration:underline;text-underline-offset:.15em}
 .play-detail-local{padding-inline-start:1.3rem}.play-detail-local li{margin:.3rem 0}
 @media(max-width:560px){.play-map-panel{padding:.7rem}.play-map{height:350px}.play-detail-info dl div{grid-template-columns:minmax(6rem,43%) minmax(0,1fr);gap:.4rem}}
+
+/* Listing and map take the wide layout; the individual guide stays readable. */
+.play-main.guide-play{width:var(--layout-width,100%);max-width:none;padding-inline:0}
+.play-card dl,.play-check-links{font-size:var(--font-ui,.9375rem)}
+@media(max-width:560px){
+  .guide-play .play-card{padding:.75rem}
+  .guide-play .play-card .play-amenities div{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+}
