@@ -745,6 +745,20 @@
       "lon": 133.736511,
       "precision": "address",
       "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%9C%9F%E5%BA%AD%E5%B8%82%E4%B9%85%E4%B8%961435"
+    },
+    {
+      "id": "yubara-footbath",
+      "lat": 35.197507,
+      "lon": 133.732812,
+      "precision": "facility",
+      "source": "https://www.okayama-kanko.jp/spot/detail_11303.html"
+    },
+    {
+      "id": "maniwa-yubara-library",
+      "lat": 35.195164,
+      "lon": 133.731705,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%9C%9F%E5%BA%AD%E5%B8%82%E8%B1%8A%E6%A0%841515"
     }
   ]
 }
