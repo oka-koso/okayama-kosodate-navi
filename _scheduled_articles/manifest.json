@@ -7,7 +7,7 @@
       "url": "articles/okayama-hoikuen-2027-complete.html",
       "category": "入園申込・手続き",
       "published": "2026-10-18",
-      "updated": "2026-10-18",
+      "updated": "2026-12-24",
       "image": "assets/bibouroku/okayama-2027-application-illustration.png"
     },
     "backlinks": [
@@ -37,7 +37,7 @@
       "url": "articles/okayama-february-hoikuen-year-end.html",
       "category": "入園申込・手続き",
       "published": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-24",
       "image": "assets/bibouroku/okayama-midyear-admission-2026.png"
     },
     "backlinks": []
@@ -221,6 +221,19 @@
       "published": "2026-12-23",
       "updated": "2026-12-23",
       "image": "assets/bibouroku/kids-first-table-setting.png"
+    },
+    "backlinks": []
+  },
+  {
+    "source": "_scheduled_articles/kids-gift-sharing.html",
+    "article": {
+      "title": "クリスマスのプレゼント、きょうだいで取り合いになったら？ 最初に決めておきたいこと",
+      "description": "新しいおもちゃを開けたら、きょうだいが同じものを使いたがる。自分のプレゼントと家族共用のおもちゃを分け、最初の遊び方を決める工夫です。",
+      "url": "articles/kids-gift-sharing.html",
+      "category": "子育て・暮らし",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "image": "assets/bibouroku/sibling-indoor-games.png"
     },
     "backlinks": []
   }
