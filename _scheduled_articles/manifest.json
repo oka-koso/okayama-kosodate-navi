@@ -7,7 +7,7 @@
       "url": "articles/okayama-hoikuen-2027-complete.html",
       "category": "入園申込・手続き",
       "published": "2026-10-18",
-      "updated": "2026-12-24",
+      "updated": "2026-12-28",
       "image": "assets/bibouroku/okayama-2027-application-illustration.png"
     },
     "backlinks": [
@@ -37,7 +37,7 @@
       "url": "articles/okayama-february-hoikuen-year-end.html",
       "category": "入園申込・手続き",
       "published": "2026-12-05",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "image": "assets/bibouroku/okayama-midyear-admission-2026.png"
     },
     "backlinks": []
@@ -273,6 +273,19 @@
       "published": "2026-12-27",
       "updated": "2026-12-27",
       "image": "assets/bibouroku/bibouroku-reading.png"
+    },
+    "backlinks": []
+  },
+  {
+    "source": "_scheduled_articles/kids-new-year-money-record.html",
+    "article": {
+      "title": "子どものお年玉、どう管理する？ 帰宅した日に親子でしておきたいこと",
+      "description": "親戚から子どもがお年玉をもらったら、帰宅後に子ども別に分け、金額や預けた分を一緒に確かめる工夫を紹介します。",
+      "url": "articles/kids-new-year-money-record.html",
+      "category": "子育て・暮らし",
+      "published": "2026-12-28",
+      "updated": "2026-12-28",
+      "image": "assets/bibouroku/keeping-childrens-art.png"
     },
     "backlinks": []
   }
