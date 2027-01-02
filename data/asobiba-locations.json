@@ -773,6 +773,27 @@
       "lon": 134.005402,
       "precision": "facility",
       "source": "https://www.okayama-kanko.jp/spot/detail_10439.html"
+    },
+    {
+      "id": "mikado-jidocenter",
+      "lat": 34.669727,
+      "lon": 133.900497,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E5%8C%97%E5%8C%BA%E4%B8%89%E9%96%80%E8%A5%BF%E7%94%BA6-32"
+    },
+    {
+      "id": "kasaoka-undokoen",
+      "lat": 34.495064,
+      "lon": 133.518478,
+      "precision": "address",
+      "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E7%AC%A0%E5%B2%A1%E5%B8%82%E4%B9%9D%E7%95%AA%E7%94%BA1-4"
+    },
+    {
+      "id": "osafune-dagashi",
+      "lat": 34.6845369,
+      "lon": 134.1435609,
+      "precision": "facility",
+      "source": "https://maps.app.goo.gl/jtQsJNhyrBHfW8yu6"
     }
   ]
 }
